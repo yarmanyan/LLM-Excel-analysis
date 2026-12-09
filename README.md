@@ -20,11 +20,11 @@ This project brings the power of Large Language Models (LLMs) directly into Exce
 
 ## Installation
 
-1. **Clone the repository** or download the `.xlsm` file.
+1. **Clone the repository** or download the `.xlsb` file.
 2. Open the file in Excel. Enable macros.
 3. **Import VBA Modules**:
    - Open the VBA editor (`Alt + F11`).
-   - Import `JsonConverter.bas` (from the `VBA-JSON` library).
+   - Import `JsonConverter.bas` (from the `VBA-JSON` library https://github.com/VBA-tools/VBA-JSON).
    - Import `modDeepSeek.bas` and `modAgent.bas`.
    - Create the UserForm `frmDialog` and paste the form code.
 4. **Configure the API Key**:
@@ -36,7 +36,7 @@ This project brings the power of Large Language Models (LLMs) directly into Exce
 
 ## Usage
 
-1. Click the "Start" button (or run the `StartDialog` macro).
+1. Click the "StartDialog" button (or run the `StartDialog` macro).
 2. Select a sheet from the dropdown (e.g., `example1` or `example2`).
 3. The `Role`, `Context`, and `Default Question` will load automatically from the `preset` sheet.
 4. Type your question (or use the default one) and click **Send**.
