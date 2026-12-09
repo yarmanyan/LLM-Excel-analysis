@@ -26,7 +26,7 @@
    - Откройте редактор VBA (`Alt + F11`).
    - Импортируйте `JsonConverter.bas` (из библиотеки `VBA-JSON` https://github.com/VBA-tools/VBA-JSON).
    - Импортируйте `modDeepSeek.bas` и `modAgent.bas`.
-   - Создайте форму `frmDialog` и вставьте код формы.
+   - В меню Tools редактора VBA → References Отметь Microsoft Scripting Runtime
 4. **Настройте API-ключ**:
    - Перейдите на лист `api`.
    - Вставьте ваш ключ DeepSeek в ячейку `B1`.

@@ -26,7 +26,7 @@ This project brings the power of Large Language Models (LLMs) directly into Exce
    - Open the VBA editor (`Alt + F11`).
    - Import `JsonConverter.bas` (from the `VBA-JSON` library https://github.com/VBA-tools/VBA-JSON).
    - Import `modDeepSeek.bas` and `modAgent.bas`.
-   - Create the UserForm `frmDialog` and paste the form code.
+   - In VBA editor, go to the Tools menu → References, and select Microsoft Scripting Runtime.
 4. **Configure the API Key**:
    - Go to the `api` sheet.
    - Paste your DeepSeek API key into cell `B1`.
